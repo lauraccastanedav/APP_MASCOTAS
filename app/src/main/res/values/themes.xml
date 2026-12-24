@@ -5,5 +5,8 @@
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
-    <style name="Theme.APP_MASCOTAS" parent="Base.Theme.APP_MASCOTAS" />
+    <style name="Theme.APP_MASCOTAS" parent="Base.Theme.APP_MASCOTAS">
+        <item name="android:textViewStyle">@style/Widget.APP_MASCOTAS.FuentePoppins</item>
+        <item name="android:buttonStyle">@style/Widget.APP_MASCOTAS.FuentePoppins</item>
+    </style>
 </resources>
