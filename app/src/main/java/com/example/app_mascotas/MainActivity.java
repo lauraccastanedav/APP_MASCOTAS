@@ -1,5 +1,6 @@
 package com.example.app_mascotas;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -27,6 +28,8 @@ public class MainActivity extends AppCompatActivity {
         FragmentTransaction ft = fm.beginTransaction();
         ft.add(R.id.contenedor, new Vista_04(), "Vista_04");
         ft.commit();
+
+        startActivity(new Intent(this, Vista_01.class));
 
     }
 }
