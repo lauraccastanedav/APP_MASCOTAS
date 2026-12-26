@@ -29,7 +29,7 @@ public class MainActivity extends AppCompatActivity {
         ft.add(R.id.contenedor, new Vista_04(), "Vista_04");
         ft.commit();
 
-        startActivity(new Intent(this, Vista_01.class));
+        startActivity(new Intent(this, Vista_00.class));
 
     }
 }
